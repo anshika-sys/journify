@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Daily Space</title>
+</head>
+
+<body style="background:#f5f0e8;font-family:Georgia,serif;margin:0;padding:0;color:#2d4a3e;">
+
+    <!-- Header Hero -->
+    <div style="position:relative;width:100%;height:320px;overflow:hidden;">
+        <img src="front.jpg" alt="header"
+            style="width:100%;height:100%;object-fit:cover;object-position:center;display:block;">
+        <!-- dark gradient overlay at bottom -->
+        <div
+            style="position:absolute;bottom:0;left:0;right:0;height:120px;background:linear-gradient(to bottom,transparent,rgba(45,74,62,0.7));">
+        </div>
+        <!-- Nav overlaid on image bottom -->
+        <nav
+            style="position:absolute;bottom:0;left:0;right:0;display:flex;align-items:center;gap:10px;padding:14px 30px;">
+            <span
+                style="font-size:1.4rem;font-weight:900;color:#f5f0e8;margin-right:16px;text-shadow:1px 1px 4px rgba(0,0,0,0.5);">✦
+                My Daily Space</span>
+            <a href="#planner"
+                style="color:#f5f0e8;text-decoration:none;font-size:0.9rem;padding:5px 14px;background:rgba(255,255,255,0.15);border-radius:20px;border:1px solid rgba(255,255,255,0.3);">📋
+                Planner</a>
+            <a href="#journal"
+                style="color:#f5f0e8;text-decoration:none;font-size:0.9rem;padding:5px 14px;background:rgba(255,255,255,0.15);border-radius:20px;border:1px solid rgba(255,255,255,0.3);">📖
+                Journal</a>
+            <a href="#thoughts"
+                style="color:#f5f0e8;text-decoration:none;font-size:0.9rem;padding:5px 14px;background:rgba(255,255,255,0.15);border-radius:20px;border:1px solid rgba(255,255,255,0.3);">💭
+                Thoughts</a>
+        </nav>
+    </div>
+
+    <!-- DAILY PLANNER -->
+    <div id="planner"
+        style="max-width:750px;margin:30px auto;background:#faf7f0;border:2px solid #2d4a3e;border-radius:12px;padding:30px;">
+
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:10px;">
+            <div style="color:#2d4a3e;font-size:2.5rem;font-weight:900;line-height:1.1;">Daily<br>Planner</div>
+            <div style="text-align:right;">
+                <div style="font-size:1.1rem;margin-bottom:8px;">
+                    date:
+                    <input type="text" placeholder="DD" maxlength="2"
+                        style="border:none;border-bottom:2px solid #2d4a3e;background:transparent;width:30px;text-align:center;font-size:1rem;">
+                    / <input type="text" placeholder="MM" maxlength="2"
+                        style="border:none;border-bottom:2px solid #2d4a3e;background:transparent;width:30px;text-align:center;font-size:1rem;">
+                    / <input type="text" placeholder="YYYY" maxlength="4"
+                        style="border:none;border-bottom:2px solid #2d4a3e;background:transparent;width:45px;text-align:center;font-size:1rem;">
+                </div>
+                <div style="display:flex;gap:8px;background:#2d4a3e;border-radius:20px;padding:4px 10px;">
+                    <span style="color:#f5f0e8;font-size:0.8rem;font-weight:bold;">S</span>
+                    <span style="color:#f5f0e8;font-size:0.8rem;font-weight:bold;">M</span>
+                    <span style="color:#f5f0e8;font-size:0.8rem;font-weight:bold;">T</span>
+                    <span style="color:#f5f0e8;font-size:0.8rem;font-weight:bold;">W</span>
+                    <span style="color:#f5f0e8;font-size:0.8rem;font-weight:bold;">T</span>
+                    <span style="color:#f5f0e8;font-size:0.8rem;font-weight:bold;">F</span>
+                    <span style="color:#f5f0e8;font-size:0.8rem;font-weight:bold;">S</span>
+                </div>
+                <div style="display:flex;gap:6px;margin-top:6px;font-size:1.3rem;">
+                    <span>☀️</span><span>⛅</span><span>🌥️</span><span>🌧️</span><span>❄️</span><span>🌬️</span><span>⛈️</span>
+                </div>
+            </div>
+        </div>
+
+        <div style="display:flex;gap:20px;margin-top:20px;">
+            <!-- Time Table -->
+            <div style="flex:1.2;">
+                <table style="width:100%;border-collapse:collapse;margin-top:20px;">
+                    <thead>
+                        <tr>
+                            <th style="background:#2d4a3e;color:#f5f0e8;padding:6px 10px;font-size:0.85rem;">TIME</th>
+                            <th style="background:#2d4a3e;color:#f5f0e8;padding:6px 10px;font-size:0.85rem;">✔</th>
+                            <th style="background:#2d4a3e;color:#f5f0e8;padding:6px 10px;font-size:0.85rem;">ACTIVITY
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;font-weight:bold;width:90px;">
+                                4:00 AM</td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="checkbox"></td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="text"
+                                    style="border:none;background:transparent;width:100%;"></td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;font-weight:bold;">5:00 AM</td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="checkbox"></td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="text"
+                                    style="border:none;background:transparent;width:100%;"></td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;font-weight:bold;">6:00 AM</td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="checkbox"></td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="text"
+                                    style="border:none;background:transparent;width:100%;"></td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;font-weight:bold;">7:00 AM</td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="checkbox"></td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="text"
+                                    style="border:none;background:transparent;width:100%;"></td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;font-weight:bold;">8:00 AM</td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="checkbox"></td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="text"
+                                    style="border:none;background:transparent;width:100%;"></td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;font-weight:bold;">9:00 AM</td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="checkbox"></td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="text"
+                                    style="border:none;background:transparent;width:100%;"></td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;font-weight:bold;">10:00 AM</td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="checkbox"></td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="text"
+                                    style="border:none;background:transparent;width:100%;"></td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;font-weight:bold;">11:00 AM</td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="checkbox"></td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="text"
+                                    style="border:none;background:transparent;width:100%;"></td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;font-weight:bold;">12:00 PM</td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="checkbox"></td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="text"
+                                    style="border:none;background:transparent;width:100%;"></td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;font-weight:bold;">13:00 PM</td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="checkbox"></td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="text"
+                                    style="border:none;background:transparent;width:100%;"></td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;font-weight:bold;">14:00 PM</td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="checkbox"></td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="text"
+                                    style="border:none;background:transparent;width:100%;"></td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;font-weight:bold;">15:00 PM</td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="checkbox"></td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="text"
+                                    style="border:none;background:transparent;width:100%;"></td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;font-weight:bold;">16:00 PM</td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="checkbox"></td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="text"
+                                    style="border:none;background:transparent;width:100%;"></td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;font-weight:bold;">17:00 PM</td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="checkbox"></td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="text"
+                                    style="border:none;background:transparent;width:100%;"></td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;font-weight:bold;">18:00 PM</td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="checkbox"></td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="text"
+                                    style="border:none;background:transparent;width:100%;"></td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;font-weight:bold;">19:00 PM</td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="checkbox"></td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="text"
+                                    style="border:none;background:transparent;width:100%;"></td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;font-weight:bold;">20:00 PM</td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="checkbox"></td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="text"
+                                    style="border:none;background:transparent;width:100%;"></td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;font-weight:bold;">21:00 PM</td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="checkbox"></td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="text"
+                                    style="border:none;background:transparent;width:100%;"></td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;font-weight:bold;">22:00 PM</td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="checkbox"></td>
+                            <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="text"
+                                    style="border:none;background:transparent;width:100%;"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Goals, Todo, Notes -->
+            <div style="flex:1;">
+                <!-- Today's Goal -->
+                <div style="border:2px solid #2d4a3e;border-radius:8px;padding:10px;">
+                    <h3
+                        style="background:#2d4a3e;color:#f5f0e8;text-align:center;margin:-10px -10px 10px;padding:6px;border-radius:6px 6px 0 0;font-size:0.85rem;">
+                        TODAY'S GOAL</h3>
+                    <div style="display:flex;align-items:center;gap:8px;margin:6px 0;">
+                        <div style="width:14px;height:14px;background:#e8b84b;border-radius:50%;flex-shrink:0;"></div>
+                        <input type="text" placeholder="Goal 1"
+                            style="border:none;border-bottom:1px solid #c8bfa8;background:transparent;flex:1;font-size:0.9rem;">
+                    </div>
+                    <div style="display:flex;align-items:center;gap:8px;margin:6px 0;">
+                        <div style="width:14px;height:14px;background:#e8b84b;border-radius:50%;flex-shrink:0;"></div>
+                        <input type="text" placeholder="Goal 2"
+                            style="border:none;border-bottom:1px solid #c8bfa8;background:transparent;flex:1;font-size:0.9rem;">
+                    </div>
+                    <div style="display:flex;align-items:center;gap:8px;margin:6px 0;">
+                        <div style="width:14px;height:14px;background:#e8b84b;border-radius:50%;flex-shrink:0;"></div>
+                        <input type="text" placeholder="Goal 3"
+                            style="border:none;border-bottom:1px solid #c8bfa8;background:transparent;flex:1;font-size:0.9rem;">
+                    </div>
+                    <div style="display:flex;align-items:center;gap:8px;margin:6px 0;">
+                        <div style="width:14px;height:14px;background:#e8b84b;border-radius:50%;flex-shrink:0;"></div>
+                        <input type="text" placeholder="Goal 4"
+                            style="border:none;border-bottom:1px solid #c8bfa8;background:transparent;flex:1;font-size:0.9rem;">
+                    </div>
+                </div>
+
+                <!-- To-Do -->
+                <div style="margin-top:14px;">
+                    <h3
+                        style="background:#2d4a3e;color:#f5f0e8;text-align:center;padding:6px;border-radius:6px;font-size:0.85rem;margin-bottom:8px;">
+                        TO-DO LISTS</h3>
+                    <div
+                        style="display:flex;align-items:center;gap:8px;margin:5px 0;border-bottom:1px solid #c8bfa8;padding-bottom:4px;">
+                        <input type="checkbox"><input type="text" placeholder="Task 1"
+                            style="border:none;background:transparent;flex:1;font-size:0.9rem;">
+                    </div>
+                    <div
+                        style="display:flex;align-items:center;gap:8px;margin:5px 0;border-bottom:1px solid #c8bfa8;padding-bottom:4px;">
+                        <input type="checkbox"><input type="text" placeholder="Task 2"
+                            style="border:none;background:transparent;flex:1;font-size:0.9rem;">
+                    </div>
+                    <div
+                        style="display:flex;align-items:center;gap:8px;margin:5px 0;border-bottom:1px solid #c8bfa8;padding-bottom:4px;">
+                        <input type="checkbox"><input type="text" placeholder="Task 3"
+                            style="border:none;background:transparent;flex:1;font-size:0.9rem;">
+                    </div>
+                    <div
+                        style="display:flex;align-items:center;gap:8px;margin:5px 0;border-bottom:1px solid #c8bfa8;padding-bottom:4px;">
+                        <input type="checkbox"><input type="text" placeholder="Task 4"
+                            style="border:none;background:transparent;flex:1;font-size:0.9rem;">
+                    </div>
+                    <div
+                        style="display:flex;align-items:center;gap:8px;margin:5px 0;border-bottom:1px solid #c8bfa8;padding-bottom:4px;">
+                        <input type="checkbox"><input type="text" placeholder="Task 5"
+                            style="border:none;background:transparent;flex:1;font-size:0.9rem;">
+                    </div>
+                    <div
+                        style="display:flex;align-items:center;gap:8px;margin:5px 0;border-bottom:1px solid #c8bfa8;padding-bottom:4px;">
+                        <input type="checkbox"><input type="text" placeholder="Task 6"
+                            style="border:none;background:transparent;flex:1;font-size:0.9rem;">
+                    </div>
+                    <div
+                        style="display:flex;align-items:center;gap:8px;margin:5px 0;border-bottom:1px solid #c8bfa8;padding-bottom:4px;">
+                        <input type="checkbox"><input type="text" placeholder="Task 7"
+                            style="border:none;background:transparent;flex:1;font-size:0.9rem;">
+                    </div>
+                    <div
+                        style="display:flex;align-items:center;gap:8px;margin:5px 0;border-bottom:1px solid #c8bfa8;padding-bottom:4px;">
+                        <input type="checkbox"><input type="text" placeholder="Task 8"
+                            style="border:none;background:transparent;flex:1;font-size:0.9rem;">
+                    </div>
+                </div>
+
+                <!-- Notes -->
+                <div style="background:#2d4a3e;border-radius:12px;padding:14px;margin-top:14px;">
+                    <h3
+                        style="background:#f5f0e8;color:#2d4a3e;text-align:center;border-radius:20px;padding:4px;font-size:0.85rem;margin:0 0 10px;">
+                        NOTES</h3>
+                    <textarea rows="2" placeholder="Note..."
+                        style="background:transparent;border:none;border-bottom:1px solid #a8c4b8;width:100%;color:#f5f0e8;font-size:0.9rem;resize:none;display:block;margin:6px 0;"></textarea>
+                    <textarea rows="2" placeholder="Note..."
+                        style="background:transparent;border:none;border-bottom:1px solid #a8c4b8;width:100%;color:#f5f0e8;font-size:0.9rem;resize:none;display:block;margin:6px 0;"></textarea>
+                    <textarea rows="2" placeholder="Note..."
+                        style="background:transparent;border:none;border-bottom:1px solid #a8c4b8;width:100%;color:#f5f0e8;font-size:0.9rem;resize:none;display:block;margin:6px 0;"></textarea>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <hr style="border:none;border-top:3px dashed #c8bfa8;margin:40px 0;">
+
+    <!-- DAILY JOURNAL -->
+    <div id="journal"
+        style="max-width:750px;margin:30px auto;background:#faf7f0;border:2px solid #2d4a3e;border-radius:12px;padding:30px;">
+
+        <div style="text-align:right;margin-bottom:20px;">
+            Date: <input type="date"
+                style="border:2px solid #2d4a3e;border-radius:20px;padding:4px 14px;background:transparent;font-size:0.9rem;">
+        </div>
+
+        <div style="font-size:2rem;font-weight:900;letter-spacing:3px;text-transform:uppercase;margin-bottom:20px;">
+            Daily Reflection</div>
+
+        <!-- Q1 -->
+        <div style="display:flex;align-items:flex-start;gap:14px;margin-bottom:24px;">
+            <div
+                style="width:44px;height:60px;border:2px solid #2d4a3e;border-radius:50%;display:flex;align-items:center;justify-content:center;font-style:italic;font-size:1.1rem;flex-shrink:0;transform:rotate(-15deg);">
+                1</div>
+            <div style="flex:1;">
+                <p style="margin:0 0 6px;">How did I feel today?</p>
+                <input type="text"
+                    style="display:block;width:100%;border:none;border-bottom:1px solid #2d4a3e;background:transparent;margin:5px 0;font-size:0.9rem;">
+                <input type="text"
+                    style="display:block;width:100%;border:none;border-bottom:1px solid #2d4a3e;background:transparent;margin:5px 0;font-size:0.9rem;">
+                <input type="text"
+                    style="display:block;width:100%;border:none;border-bottom:1px solid #2d4a3e;background:transparent;margin:5px 0;font-size:0.9rem;">
+            </div>
+        </div>
+
+        <!-- Q2 -->
+        <div style="display:flex;align-items:flex-start;gap:14px;margin-bottom:24px;">
+            <div
+                style="width:44px;height:60px;border:2px solid #2d4a3e;border-radius:50%;display:flex;align-items:center;justify-content:center;font-style:italic;font-size:1.1rem;flex-shrink:0;transform:rotate(-15deg);">
+                2</div>
+            <div style="flex:1;">
+                <p style="margin:0 0 6px;">Three great things that happened today:</p>
+                + <input type="text"
+                    style="display:inline;width:90%;border:none;border-bottom:1px solid #2d4a3e;background:transparent;font-size:0.9rem;">
+                <input type="text"
+                    style="display:block;width:100%;border:none;border-bottom:1px solid #2d4a3e;background:transparent;margin:5px 0;font-size:0.9rem;">
+                + <input type="text"
+                    style="display:inline;width:90%;border:none;border-bottom:1px solid #2d4a3e;background:transparent;font-size:0.9rem;">
+                <input type="text"
+                    style="display:block;width:100%;border:none;border-bottom:1px solid #2d4a3e;background:transparent;margin:5px 0;font-size:0.9rem;">
+                + <input type="text"
+                    style="display:inline;width:90%;border:none;border-bottom:1px solid #2d4a3e;background:transparent;font-size:0.9rem;">
+                <input type="text"
+                    style="display:block;width:100%;border:none;border-bottom:1px solid #2d4a3e;background:transparent;margin:5px 0;font-size:0.9rem;">
+            </div>
+        </div>
+
+        <!-- Q3 & Q4 -->
+        <div style="display:flex;gap:20px;margin-bottom:24px;">
+            <div style="display:flex;align-items:flex-start;gap:14px;flex:1;">
+                <div
+                    style="width:44px;height:60px;border:2px solid #2d4a3e;border-radius:50%;display:flex;align-items:center;justify-content:center;font-style:italic;font-size:1.1rem;flex-shrink:0;transform:rotate(-15deg);">
+                    3</div>
+                <div style="flex:1;">
+                    <p style="margin:0 0 6px;">Challenges of the day:</p>
+                    <input type="text"
+                        style="display:block;width:100%;border:none;border-bottom:1px solid #2d4a3e;background:transparent;margin:5px 0;font-size:0.9rem;">
+                    <input type="text"
+                        style="display:block;width:100%;border:none;border-bottom:1px solid #2d4a3e;background:transparent;margin:5px 0;font-size:0.9rem;">
+                    <input type="text"
+                        style="display:block;width:100%;border:none;border-bottom:1px solid #2d4a3e;background:transparent;margin:5px 0;font-size:0.9rem;">
+                </div>
+            </div>
+            <div style="display:flex;align-items:flex-start;gap:14px;flex:1;">
+                <div
+                    style="width:44px;height:60px;border:2px solid #2d4a3e;border-radius:50%;display:flex;align-items:center;justify-content:center;font-style:italic;font-size:1.1rem;flex-shrink:0;transform:rotate(-15deg);">
+                    4</div>
+                <div style="flex:1;">
+                    <p style="margin:0 0 6px;">Achievements of the day:</p>
+                    <input type="text"
+                        style="display:block;width:100%;border:none;border-bottom:1px solid #2d4a3e;background:transparent;margin:5px 0;font-size:0.9rem;">
+                    <input type="text"
+                        style="display:block;width:100%;border:none;border-bottom:1px solid #2d4a3e;background:transparent;margin:5px 0;font-size:0.9rem;">
+                    <input type="text"
+                        style="display:block;width:100%;border:none;border-bottom:1px solid #2d4a3e;background:transparent;margin:5px 0;font-size:0.9rem;">
+                </div>
+            </div>
+        </div>
+
+        <!-- Q5 -->
+        <div style="display:flex;align-items:flex-start;gap:14px;margin-bottom:24px;">
+            <div
+                style="width:44px;height:60px;border:2px solid #2d4a3e;border-radius:50%;display:flex;align-items:center;justify-content:center;font-style:italic;font-size:1.1rem;flex-shrink:0;transform:rotate(-15deg);">
+                5</div>
+            <div style="flex:1;">
+                <p style="margin:0 0 6px;">I am grateful for:</p>
+                <input type="text"
+                    style="display:block;width:100%;border:none;border-bottom:1px solid #2d4a3e;background:transparent;margin:5px 0;font-size:0.9rem;">
+                <input type="text"
+                    style="display:block;width:100%;border:none;border-bottom:1px solid #2d4a3e;background:transparent;margin:5px 0;font-size:0.9rem;">
+                <input type="text"
+                    style="display:block;width:100%;border:none;border-bottom:1px solid #2d4a3e;background:transparent;margin:5px 0;font-size:0.9rem;">
+                <input type="text"
+                    style="display:block;width:100%;border:none;border-bottom:1px solid #2d4a3e;background:transparent;margin:5px 0;font-size:0.9rem;">
+            </div>
+        </div>
+
+        <!-- Q6 -->
+        <div style="display:flex;align-items:flex-start;gap:14px;margin-bottom:24px;">
+            <div
+                style="width:44px;height:60px;border:2px solid #2d4a3e;border-radius:50%;display:flex;align-items:center;justify-content:center;font-style:italic;font-size:1.1rem;flex-shrink:0;transform:rotate(-15deg);">
+                6</div>
+            <div style="flex:1;">
+                <p style="margin:0 0 6px;">What can I do to make tomorrow better than today?</p>
+                <input type="text"
+                    style="display:block;width:100%;border:none;border-bottom:1px solid #2d4a3e;background:transparent;margin:5px 0;font-size:0.9rem;">
+                <input type="text"
+                    style="display:block;width:100%;border:none;border-bottom:1px solid #2d4a3e;background:transparent;margin:5px 0;font-size:0.9rem;">
+                <input type="text"
+                    style="display:block;width:100%;border:none;border-bottom:1px solid #2d4a3e;background:transparent;margin:5px 0;font-size:0.9rem;">
+                <input type="text"
+                    style="display:block;width:100%;border:none;border-bottom:1px solid #2d4a3e;background:transparent;margin:5px 0;font-size:0.9rem;">
+            </div>
+        </div>
+
+        <!-- Time Log -->
+        <details>
+            <summary
+                style="cursor:pointer;background:#2d4a3e;color:#f5f0e8;padding:8px 14px;border-radius:8px;font-size:0.9rem;">
+                📋 TIME LOG FOR TODAY</summary>
+            <table style="width:100%;border-collapse:collapse;margin-top:10px;">
+                <thead>
+                    <tr>
+                        <th style="background:#2d4a3e;color:#f5f0e8;padding:6px 10px;">TIME</th>
+                        <th style="background:#2d4a3e;color:#f5f0e8;padding:6px 10px;">✔</th>
+                        <th style="background:#2d4a3e;color:#f5f0e8;padding:6px 10px;">WHAT I DID</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;font-weight:bold;">Morning</td>
+                        <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="checkbox"></td>
+                        <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="text"
+                                style="border:none;background:transparent;width:100%;"></td>
+                    </tr>
+                    <tr>
+                        <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;font-weight:bold;">Afternoon</td>
+                        <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="checkbox"></td>
+                        <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="text"
+                                style="border:none;background:transparent;width:100%;"></td>
+                    </tr>
+                    <tr>
+                        <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;font-weight:bold;">Evening</td>
+                        <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="checkbox"></td>
+                        <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="text"
+                                style="border:none;background:transparent;width:100%;"></td>
+                    </tr>
+                    <tr>
+                        <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;font-weight:bold;">Night</td>
+                        <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="checkbox"></td>
+                        <td style="border-bottom:1px solid #c8bfa8;padding:5px 10px;"><input type="text"
+                                style="border:none;background:transparent;width:100%;"></td>
+                    </tr>
+                </tbody>
+            </table>
+        </details>
+    </div>
+
+    <hr style="border:none;border-top:3px dashed #c8bfa8;margin:40px 0;">
+
+    <!-- DAILY THOUGHTS -->
+    <div id="thoughts"
+        style="max-width:750px;margin:30px auto;background:#faf7f0;border:2px solid #2d4a3e;border-radius:12px;padding:30px;">
+
+        <div style="font-size:2rem;font-weight:900;color:#2d4a3e;margin-bottom:6px;">💭 Daily Thoughts</div>
+        <div style="color:#7a9e8e;font-size:0.9rem;margin-bottom:20px;">Capture your ideas, reflections and random
+            musings</div>
+
+        <div id="thoughts-list">
+            <div
+                style="border-left:4px solid #2d4a3e;padding:10px 14px;margin:12px 0;background:#f0ebe0;border-radius:0 8px 8px 0;">
+                <input type="text" placeholder="Title your thought..."
+                    style="border:none;border-bottom:1px solid #c8bfa8;background:transparent;width:100%;font-size:1rem;margin-bottom:6px;">
+                <textarea rows="3" placeholder="Write your thought here..."
+                    style="border:none;border-bottom:1px solid #c8bfa8;background:transparent;width:100%;font-size:0.9rem;resize:none;color:#2d4a3e;"></textarea>
+                <div style="font-size:0.75rem;color:#7a9e8e;margin-top:4px;">📅 <input type="date"
+                        style="border:none;background:transparent;font-size:0.75rem;color:#7a9e8e;"> &nbsp; 🏷️ <input
+                        type="text" placeholder="tag"
+                        style="border:none;border-bottom:1px solid #c8bfa8;background:transparent;width:80px;font-size:0.75rem;">
+                </div>
+            </div>
+            <div
+                style="border-left:4px solid #2d4a3e;padding:10px 14px;margin:12px 0;background:#f0ebe0;border-radius:0 8px 8px 0;">
+                <input type="text" placeholder="Title your thought..."
+                    style="border:none;border-bottom:1px solid #c8bfa8;background:transparent;width:100%;font-size:1rem;margin-bottom:6px;">
+                <textarea rows="3" placeholder="Write your thought here..."
+                    style="border:none;border-bottom:1px solid #c8bfa8;background:transparent;width:100%;font-size:0.9rem;resize:none;color:#2d4a3e;"></textarea>
+                <div style="font-size:0.75rem;color:#7a9e8e;margin-top:4px;">📅 <input type="date"
+                        style="border:none;background:transparent;font-size:0.75rem;color:#7a9e8e;"> &nbsp; 🏷️ <input
+                        type="text" placeholder="tag"
+                        style="border:none;border-bottom:1px solid #c8bfa8;background:transparent;width:80px;font-size:0.75rem;">
+                </div>
+            </div>
+            <div
+                style="border-left:4px solid #2d4a3e;padding:10px 14px;margin:12px 0;background:#f0ebe0;border-radius:0 8px 8px 0;">
+                <input type="text" placeholder="Title your thought..."
+                    style="border:none;border-bottom:1px solid #c8bfa8;background:transparent;width:100%;font-size:1rem;margin-bottom:6px;">
+                <textarea rows="3" placeholder="Write your thought here..."
+                    style="border:none;border-bottom:1px solid #c8bfa8;background:transparent;width:100%;font-size:0.9rem;resize:none;color:#2d4a3e;"></textarea>
+                <div style="font-size:0.75rem;color:#7a9e8e;margin-top:4px;">📅 <input type="date"
+                        style="border:none;background:transparent;font-size:0.75rem;color:#7a9e8e;"> &nbsp; 🏷️ <input
+                        type="text" placeholder="tag"
+                        style="border:none;border-bottom:1px solid #c8bfa8;background:transparent;width:80px;font-size:0.75rem;">
+                </div>
+            </div>
+        </div>
+
+        <button onclick="addThought()"
+            style="background:#2d4a3e;color:#f5f0e8;border:none;padding:8px 20px;border-radius:20px;cursor:pointer;font-size:0.9rem;margin-top:10px;">+
+            Add New Thought</button>
+    </div>
+
+    <br><br>
+
+    <script>
+        function addThought() {
+            const list = document.getElementById('thoughts-list');
+            const div = document.createElement('div');
+            div.style = "border-left:4px solid #2d4a3e;padding:10px 14px;margin:12px 0;background:#f0ebe0;border-radius:0 8px 8px 0;";
+            div.innerHTML = `
+    <input type="text" placeholder="Title your thought..." style="border:none;border-bottom:1px solid #c8bfa8;background:transparent;width:100%;font-size:1rem;margin-bottom:6px;">
+    <textarea rows="3" placeholder="Write your thought here..." style="border:none;border-bottom:1px solid #c8bfa8;background:transparent;width:100%;font-size:0.9rem;resize:none;color:#2d4a3e;"></textarea>
+    <div style="font-size:0.75rem;color:#7a9e8e;margin-top:4px;">📅 <input type="date" style="border:none;background:transparent;font-size:0.75rem;color:#7a9e8e;"> &nbsp; 🏷️ <input type="text" placeholder="tag" style="border:none;border-bottom:1px solid #c8bfa8;background:transparent;width:80px;font-size:0.75rem;"></div>
+  `;
+            list.appendChild(div);
+            div.scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+
+</body>
+
+</html>
